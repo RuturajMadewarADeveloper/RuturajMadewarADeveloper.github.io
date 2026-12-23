@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ruturaj Madewar — Web &amp; Android SaaS Apps</title>
+    <meta
+      name="description"
+      content="See the work. Before you judge. Real Web and Android SaaS apps built by Ruturaj Madewar."
+    />
+    <meta property="og:title" content="Ruturaj Madewar — Web &amp; Android SaaS Apps" />
+    <meta
+      property="og:description"
+      content="See the work. Before you judge. Real Web and Android SaaS apps built by Ruturaj Madewar."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ruturajmadewaradeveloper.github.io" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#EBF4FF" />
+
+    <!-- ================================================================
+         Google Analytics 4 (GA4)
+         Replace G-XXXXXXXXXX with your real GA4 Measurement ID.
+         ================================================================ -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        window.dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX', { anonymize_ip: true });
+    </script>
+
+    <!-- Google Fonts: Plus Jakarta Sans, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- ==================== STICKY LIGHT NAVBAR ==================== -->
+    <header class="navbar-wrap" id="top">
+      <div class="container navbar-inner">
+        <a href="#top" class="brand" aria-label="Ruturaj Madewar home">
+          <svg
+            class="brand-cube"
+            viewBox="0 0 32 32"
+            width="28"
+            height="28"
+            fill="none"
+            aria-hidden="true"
+          >
+            <polygon points="16,3 28,9.5 16,16 4,9.5" fill="#60A5FA" />
+            <polygon points="4,9.5 16,16 16,29 4,22.5" fill="#2563EB" />
+            <polygon points="28,9.5 28,22.5 16,29 16,16" fill="#34D399" />
+            <polygon points="16,3 28,9.5 16,16 4,9.5" stroke="#1E3A8A" stroke-opacity="0.14" stroke-width="1" />
+          </svg>
+          <span class="brand-text">Ruturaj Madewar</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#apps" class="nav-link" data-section="apps">Apps</a>
+          <a href="#about" class="nav-link" data-section="about">About</a>
+          <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        </nav>
+
+        <button
+          type="button"
+          class="btn-icon mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu"
+        >
+          <svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <div class="mobile-drawer-inner">
+          <a href="#apps" class="mobile-link" data-section="apps">Apps</a>
+          <a href="#about" class="mobile-link" data-section="about">About</a>
+          <a href="#contact" class="mobile-link" data-section="contact">Contact</a>
+          <a
+            href="https://github.com/RuturajMadewarADeveloper"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mobile-link mobile-link-ext"
+          >
+            GitHub
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7" />
+              <path d="M7 7h10v10" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- ==================== HERO SECTION ==================== -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="pill-badge pill-sky">SAAS DEVELOPER</span>
+
+            <h1 id="hero-heading" class="hero-title">
+              Hi, I'm Ruturaj. I build <span class="text-sky">Web &amp; Android</span> SaaS apps.
+            </h1>
+
+            <p class="hero-tagline">See the work. Before you judge.</p>
+
+            <div class="hero-actions">
+              <a href="#apps" class="btn btn-primary btn-lg">
+                <span>See My Apps</span>
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <polyline points="19 12 12 19 5 12" />
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-secondary btn-lg">
+                <span>Contact</span>
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="island-float">
+              <img
+                src="./images/hero-island.png"
+                alt="Isometric floating island representing Web, Android, and cloud SaaS apps"
+                class="hero-island-img"
+                id="hero-island-img"
+                width="1024"
+                height="1024"
+              />
+              <!-- Graceful inline isometric SVG island fallback if hero-island.png is missing -->
+              <svg
+                id="hero-island-fallback"
+                class="hero-island-fallback"
+                viewBox="0 0 420 400"
+                fill="none"
+                role="img"
+                aria-label="Isometric floating island illustration"
+                hidden
+              >
+                <ellipse cx="210" cy="346" rx="112" ry="18" fill="#CBD5E1" fill-opacity="0.35" />
+                <!-- Soft clouds -->
+                <path d="M58 148c0-10 8-18 18-18 4-9 13-15 23-15 13 0 24 9 26 22 8 1 14 8 14 16 0 9-7 16-16 16H74c-9 0-16-7-16-16z" fill="#FFFFFF" fill-opacity="0.92" />
+                <path d="M294 316c0-8 7-15 15-15 3-7 10-12 19-12 11 0 20 8 21 19 6 1 11 6 11 13 0 7-6 13-13 13h-40c-7 0-13-6-13-13z" fill="#FFFFFF" fill-opacity="0.9" />
+                <!-- Floating island rock base -->
+                <polygon points="210,334 86,250 112,216 210,274 308,216 334,250" fill="#B89F88" />
+                <polygon points="210,334 86,250 210,274" fill="#9A816C" />
+                <polygon points="210,334 334,250 210,274" fill="#C9B29B" />
+                <!-- Grass platform -->
+                <polygon points="210,146 338,214 210,282 82,214" fill="#7BD46D" />
+                <polygon points="82,214 210,282 210,298 82,230" fill="#5CB351" />
+                <polygon points="338,214 210,282 210,298 338,230" fill="#46963D" />
+                <!-- Waterfalls -->
+                <polygon points="148,248 168,259 168,318 148,308" fill="#60A5FA" fill-opacity="0.88" />
+                <polygon points="252,259 272,248 272,308 252,318" fill="#93C5FD" fill-opacity="0.9" />
+                <!-- Cream studio house -->
+                <polygon points="210,118 264,147 210,176 156,147" fill="#FDE68A" />
+                <polygon points="156,147 210,176 210,224 156,195" fill="#F59E7B" />
+                <polygon points="264,147 210,176 210,224 264,195" fill="#FCD34D" />
+                <!-- Top roof block -->
+                <polygon points="210,96 244,114 210,132 176,114" fill="#FB7185" />
+                <polygon points="176,114 210,132 210,152 176,134" fill="#E15A6F" />
+                <polygon points="244,114 210,132 210,152 244,134" fill="#FDBA74" />
+                <!-- Trees -->
+                <polygon points="118,176 134,206 102,206" fill="#2F855A" />
+                <polygon points="118,162 130,188 106,188" fill="#48BB78" />
+                <polygon points="300,178 316,208 284,208" fill="#2F855A" />
+                <polygon points="300,164 312,190 288,190" fill="#48BB78" />
+                <!-- Floating Android Cube (Green) -->
+                <g transform="translate(86 106)">
+                  <polygon points="22,0 44,12 22,24 0,12" fill="#4ADE80" />
+                  <polygon points="0,12 22,24 22,48 0,36" fill="#16A34A" />
+                  <polygon points="44,12 44,36 22,48 22,24" fill="#22C55E" />
+                </g>
+                <!-- Floating Web Cube (Blue) -->
+                <g transform="translate(274 52)">
+                  <polygon points="24,0 48,13 24,26 0,13" fill="#60A5FA" />
+                  <polygon points="0,13 24,26 24,52 0,39" fill="#1D4ED8" />
+                  <polygon points="48,13 48,39 24,52 24,26" fill="#2563EB" />
+                </g>
+                <!-- Floating Cloud SaaS Cube (Purple) -->
+                <g transform="translate(314 134)">
+                  <polygon points="20,0 40,11 20,22 0,11" fill="#C084FC" />
+                  <polygon points="0,11 20,22 20,44 0,33" fill="#7E22CE" />
+                  <polygon points="40,11 40,33 20,44 20,22" fill="#A855F7" />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== MY APPS SECTION ==================== -->
+      <section class="section" id="apps" aria-labelledby="apps-heading">
+        <div class="container">
+          <div class="section-head">
+            <h2 id="apps-heading" class="section-title">My Apps</h2>
+            <p class="section-desc">
+              Everything I've built lives here—real Web and Android SaaS apps you can actually open, try, and download. Tap any app to check it out.
+            </p>
+          </div>
+
+          <!-- Filter Pills & Search Controls -->
+          <div class="apps-toolbar" role="region" aria-label="Filter apps">
+            <div class="filter-pills" role="tablist" aria-label="Filter by platform">
+              <button
+                type="button"
+                class="filter-pill is-active"
+                role="tab"
+                aria-selected="true"
+                data-platform="all"
+              >
+                All <span class="pill-count mono" id="count-all">0</span>
+              </button>
+              <button
+                type="button"
+                class="filter-pill"
+                role="tab"
+                aria-selected="false"
+                data-platform="web"
+              >
+                Web <span class="pill-count mono" id="count-web">0</span>
+              </button>
+              <button
+                type="button"
+                class="filter-pill"
+                role="tab"
+                aria-selected="false"
+                data-platform="android"
+              >
+                Android <span class="pill-count mono" id="count-android">0</span>
+              </button>
+            </div>
+
+            <div class="search-box">
+              <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+              <input
+                type="search"
+                id="app-search"
+                class="search-input"
+                placeholder="Search apps..."
+                aria-label="Search apps"
+              />
+            </div>
+          </div>
+
+          <div class="category-row" id="category-pills" hidden></div>
+
+          <!-- Apps Grid -->
+          <div class="apps-grid" id="apps-grid" aria-live="polite">
+            <div class="card empty-card">
+              <p class="muted-text">Loading apps...</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ABOUT SECTION ==================== -->
+      <section class="section" id="about" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="card about-card">
+            <div class="about-header">
+              <h2 id="about-heading" class="section-title">About Me</h2>
+              <span class="pill-badge pill-sky">SAAS DEVELOPER</span>
+            </div>
+
+            <p class="about-bio">
+              I'm a Web and Android developer who loves turning quiet ideas into real SaaS apps people can actually use. No big promises, no fancy titles—just honest work that speaks for itself.
+            </p>
+
+            <div class="tools-block">
+              <h3 class="tools-heading">Core Tools</h3>
+              <div class="tools-pills">
+                <span class="tool-pill">JavaScript</span>
+                <span class="tool-pill">HTML &amp; CSS</span>
+                <span class="tool-pill">Kotlin</span>
+                <span class="tool-pill">Jetpack Compose</span>
+                <span class="tool-pill">Android SDK</span>
+                <span class="tool-pill">Git &amp; GitHub</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== CONTACT SECTION ==================== -->
+      <section class="section" id="contact" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="card contact-card">
+            <h2 id="contact-heading" class="section-title">Get in Touch</h2>
+            <p class="contact-sub">
+              Got feedback on an app, found a bug, or want to build something together? Copy my email or drop a quick message.
+            </p>
+
+            <div class="email-strip">
+              <span class="email-address mono" id="contact-email">ruturajmadewar18@gmail.com</span>
+              <button type="button" class="btn btn-primary btn-sm" id="copy-email-btn">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                </svg>
+                <span>Copy Email</span>
+              </button>
+            </div>
+
+            <div class="contact-actions">
+              <a
+                href="https://github.com/RuturajMadewarADeveloper"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm"
+                data-track="github_profile"
+              >
+                <span>GitHub</span>
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </a>
+              <button
+                type="button"
+                class="btn btn-secondary btn-sm"
+                id="toggle-message-btn"
+                aria-expanded="false"
+                aria-controls="message-form-wrap"
+              >
+                <span>Send a Message</span>
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+            </div>
+
+            <!-- Expandable Web3Forms Contact Form -->
+            <div class="message-form-wrap" id="message-form-wrap" hidden>
+              <form
+                id="message-form"
+                class="message-form"
+                action="https://api.web3forms.com/submit"
+                method="POST"
+              >
+                <!-- Replace YOUR_WEB3FORMS_ACCESS_KEY with your key from https://web3forms.com -->
+                <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+                <input type="hidden" name="subject" value="New Message from Ruturaj Madewar Portfolio" />
+                <input type="hidden" name="from_name" value="Ruturaj Madewar Portfolio" />
+                <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off" />
+
+                <div class="form-row">
+                  <div class="field">
+                    <label for="msg-name" class="field-label">Name</label>
+                    <input
+                      id="msg-name"
+                      name="name"
+                      type="text"
+                      required
+                      placeholder="Alex Patel"
+                      class="input"
+                    />
+                  </div>
+                  <div class="field">
+                    <label for="msg-email" class="field-label">Email</label>
+                    <input
+                      id="msg-email"
+                      name="email"
+                      type="email"
+                      required
+                      placeholder="alex@example.com"
+                      class="input"
+                    />
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="msg-body" class="field-label">Message</label>
+                  <textarea
+                    id="msg-body"
+                    name="message"
+                    rows="3"
+                    required
+                    placeholder="Share feedback, a bug report, or a project idea..."
+                    class="input textarea"
+                  ></textarea>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary btn-sm" id="msg-submit-btn">
+                    Send Message
+                  </button>
+                  <span class="form-status" id="msg-status" role="status" aria-live="polite"></span>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">© 2026 Ruturaj Madewar</p>
+
+        <nav class="footer-links" aria-label="Footer links">
+          <a href="#apps">Apps</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a
+            href="https://github.com/RuturajMadewarADeveloper"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+        </nav>
+
+        <button
+          type="button"
+          class="footer-owner-btn"
+          id="owner-open-btn"
+          aria-label="Open owner admin panel"
+        >
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="11" width="16" height="10" rx="2" />
+            <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+          </svg>
+          <span>Owner</span>
+        </button>
+      </div>
+    </footer>
+
+    <!-- ==================== PROJECT DETAIL MODAL ==================== -->
+    <div
+      class="modal-backdrop"
+      id="inspector-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="inspector-title"
+      hidden
+    >
+      <div class="modal inspector-modal" id="inspector-modal">
+        <div class="modal-topbar">
+          <div class="inspector-meta">
+            <span class="version-badge mono" id="inspector-counter">1 / 1</span>
+            <span class="status-inline" id="inspector-status"></span>
+          </div>
+          <div class="inspector-nav">
+            <button type="button" class="btn btn-secondary btn-xs" id="inspector-prev" aria-label="Previous app">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+              <span class="nav-btn-label">Prev</span>
+            </button>
+            <button type="button" class="btn btn-secondary btn-xs" id="inspector-next" aria-label="Next app">
+              <span class="nav-btn-label">Next</span>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+            <button type="button" class="btn-icon btn-icon-sm" id="inspector-close" aria-label="Close app details">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18" />
+                <line x1="6" y1="6" x2="18" y2="18" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="inspector-header">
+          <div class="inspector-kicker" id="inspector-kicker"></div>
+          <h2 class="inspector-title" id="inspector-title"></h2>
+          <p class="inspector-summary" id="inspector-summary"></p>
+        </div>
+
+        <div class="inspector-tabs" role="tablist" aria-label="App details views">
+          <button
+            type="button"
+            class="inspector-tab is-active"
+            role="tab"
+            aria-selected="true"
+            data-tab="preview"
+          >
+            Preview
+          </button>
+          <button
+            type="button"
+            class="inspector-tab"
+            role="tab"
+            aria-selected="false"
+            data-tab="details"
+          >
+            Details
+          </button>
+          <button
+            type="button"
+            class="inspector-tab"
+            role="tab"
+            aria-selected="false"
+            data-tab="changelog"
+          >
+            Changelog
+          </button>
+        </div>
+
+        <div class="inspector-body" id="inspector-body"></div>
+
+        <div class="inspector-footer">
+          <div class="inspector-tech" id="inspector-tech"></div>
+          <div class="inspector-actions" id="inspector-actions"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== OWNER ADMIN MODAL ==================== -->
+    <div
+      class="modal-backdrop"
+      id="admin-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="admin-title"
+      hidden
+    >
+      <div class="modal admin-modal" id="admin-modal">
+        <div class="modal-topbar">
+          <div class="admin-meta">
+            <span class="status-dot dot-beta" id="admin-mode-dot" aria-hidden="true"></span>
+            <span class="admin-mode-label" id="admin-mode-label">Locked</span>
+          </div>
+          <div class="admin-top-actions">
+            <button type="button" class="btn btn-secondary btn-xs" id="admin-lock-btn" hidden>
+              Lock / Sign Out
+            </button>
+            <button type="button" class="btn-icon btn-icon-sm" id="admin-close-btn" aria-label="Close admin panel">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18" />
+                <line x1="6" y1="6" x2="18" y2="18" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="admin-scroll" id="admin-scroll">
+          <!-- Login View -->
+          <div class="admin-login-view" id="admin-login-view">
+            <div class="admin-head">
+              <p class="admin-kicker">Owner Access · GitHub API</p>
+              <h2 id="admin-title" class="admin-title">Manage Apps</h2>
+              <p class="admin-sub">
+                Sign in with your GitHub token to publish directly to
+                <code class="mono inline-code">RuturajMadewarADeveloper.github.io</code>.
+                No password or token is stored in source code.
+              </p>
+            </div>
+
+            <form id="admin-login-form" class="admin-form">
+              <div class="field">
+                <label for="admin-token-input" class="field-label">GitHub Personal Access Token (PAT)</label>
+                <input
+                  id="admin-token-input"
+                  type="password"
+                  class="input mono"
+                  placeholder="github_pat_... or ghp_..."
+                  autocomplete="off"
+                  spellcheck="false"
+                />
+                <span class="field-hint">
+                  Needs <strong>Contents: Read &amp; Write</strong> on <code class="mono inline-code">RuturajMadewarADeveloper.github.io</code>.
+                </span>
+              </div>
+
+              <label class="checkbox-row">
+                <input type="checkbox" id="admin-remember-token" />
+                <span>Remember token in this browser</span>
+              </label>
+
+              <div class="admin-login-actions">
+                <button type="submit" class="btn btn-primary" id="admin-connect-btn">
+                  Connect GitHub Token
+                </button>
+                <button type="button" class="btn btn-secondary" id="admin-preview-btn">
+                  Local Preview Mode
+                </button>
+              </div>
+              <p class="form-status" id="admin-login-status" role="status" aria-live="polite"></p>
+            </form>
+
+            <div class="admin-repo-meta mono">
+              <span>RuturajMadewarADeveloper/RuturajMadewarADeveloper.github.io</span>
+              <span>Branch: main · File: projects.json</span>
+            </div>
+          </div>
+
+          <!-- Authenticated Dashboard View -->
+          <div class="admin-dash-view" id="admin-dash-view" hidden>
+            <div class="admin-dash-head">
+              <div>
+                <p class="admin-kicker" id="admin-dash-kicker">GitHub Mode · Ready</p>
+                <h2 class="admin-title">Your Apps</h2>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" id="admin-publish-btn">
+                Publish / Save
+              </button>
+            </div>
+            <p class="form-status" id="admin-dash-status" role="status" aria-live="polite"></p>
+
+            <!-- Draft Apps List -->
+            <div class="admin-list-section">
+              <div class="admin-section-bar">
+                <span class="admin-section-label">Apps (<span id="admin-list-count">0</span>)</span>
+                <button type="button" class="btn btn-secondary btn-xs" id="admin-new-btn">+ Add New</button>
+              </div>
+              <div id="admin-project-list" class="admin-project-list"></div>
+            </div>
+
+            <!-- Add / Edit Form -->
+            <form id="admin-app-form" class="admin-app-form">
+              <input type="hidden" id="adm-edit-index" value="-1" />
+              <div class="admin-form-title-row">
+                <h3 class="admin-section-label" id="admin-form-heading">Add New App</h3>
+                <button type="button" class="btn btn-secondary btn-xs" id="admin-cancel-edit" hidden>Cancel Edit</button>
+              </div>
+
+              <div class="field">
+                <label for="adm-title" class="field-label">App Title *</label>
+                <input id="adm-title" type="text" required class="input" placeholder="SnapFormat" />
+              </div>
+
+              <div class="admin-grid-2">
+                <div class="field">
+                  <label for="adm-platform" class="field-label">Platform *</label>
+                  <select id="adm-platform" class="input">
+                    <option value="web">Web</option>
+                    <option value="android">Android</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="adm-status" class="field-label">Status *</label>
+                  <select id="adm-status" class="input">
+                    <option value="LIVE">LIVE</option>
+                    <option value="BETA">BETA</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="admin-grid-2">
+                <div class="field">
+                  <label for="adm-category" class="field-label">Category *</label>
+                  <input id="adm-category" type="text" required class="input" placeholder="Productivity" />
+                </div>
+                <div class="field">
+                  <label for="adm-version" class="field-label">Version *</label>
+                  <input id="adm-version" type="text" required class="input mono" value="v1.0" placeholder="v1.0" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="adm-tagline" class="field-label">Short Summary *</label>
+                <input id="adm-tagline" type="text" required class="input" placeholder="Fast one-line summary shown on the app card." />
+              </div>
+
+              <div class="field">
+                <label for="adm-description" class="field-label">Full Description *</label>
+                <textarea id="adm-description" rows="3" required class="input textarea" placeholder="Detailed overview shown inside the app detail modal."></textarea>
+              </div>
+
+              <div class="field">
+                <label for="adm-primary-url" class="field-label" id="adm-primary-url-label">Live URL (Web)</label>
+                <input id="adm-primary-url" type="url" class="input mono" placeholder="https://..." />
+              </div>
+
+              <div class="field">
+                <label for="adm-repo-url" class="field-label">GitHub Repo URL</label>
+                <input id="adm-repo-url" type="url" class="input mono" placeholder="https://github.com/RuturajMadewarADeveloper/..." />
+              </div>
+
+              <div class="field">
+                <label for="adm-screenshot-url" class="field-label">Screenshot URL or Upload</label>
+                <input id="adm-screenshot-url" type="text" class="input mono" placeholder="https://... or images/app.png" />
+                <div class="upload-row">
+                  <label class="btn btn-secondary btn-xs upload-label" for="adm-screenshot-file">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                      <polyline points="17 8 12 3 7 8" />
+                      <line x1="12" y1="3" x2="12" y2="15" />
+                    </svg>
+                    <span>Upload from Phone</span>
+                    <input id="adm-screenshot-file" type="file" accept="image/*" class="sr-only" />
+                  </label>
+                  <button type="button" class="btn btn-secondary btn-xs" id="adm-clear-image" hidden>Clear Image</button>
+                </div>
+                <span class="field-hint" id="adm-upload-hint">PNG, JPG, WebP, or GIF (max 5 MB). Uploads to images/ on GitHub when saving.</span>
+                <div class="adm-thumb-wrap" id="adm-thumb-wrap" hidden>
+                  <img id="adm-thumb-img" alt="Selected screenshot preview" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="adm-tech" class="field-label">Tech Stack (comma-separated)</label>
+                <input id="adm-tech" type="text" class="input" placeholder="JavaScript, Kotlin, Jetpack Compose" />
+              </div>
+
+              <div class="field">
+                <label for="adm-changelog" class="field-label">Latest Changelog Note</label>
+                <input id="adm-changelog" type="text" class="input" placeholder="Initial public release." />
+              </div>
+
+              <div class="admin-form-actions">
+                <button type="submit" class="btn btn-primary" id="adm-save-item-btn">
+                  Save App to Draft
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== TOAST REGION ==================== -->
+    <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
